@@ -1,0 +1,21 @@
+{
+  "status": "OFFLINE, NOT FLASHED",
+  "base": "9f7a35fd68f19147e1d0d914194ee593ba9a88d16222f46d3eceb2e02595a79b",
+  "sha256": "e2a2d933eeb9fc2f63a1c22ec88a1be068feace0f917604e893f2c45f07fde57",
+  "CA": "0x95ff",
+  "base_CA": "0xf4c1",
+  "code_and_log_bytes": 1712,
+  "state": "0xc01a2960",
+  "sites": {
+    "0xc00c3d92": "h_down",
+    "0xc00c3d98": "h_af1",
+    "0xc00c33f6": "h_af2",
+    "0xc00c3406": "h_prep",
+    "0xc00c399c": "h_step",
+    "0xc00c39d8": "h_step",
+    "0xc00c5686": "h_dac",
+    "0xc00c57ee": "h_end",
+    "0xc00c3da0": "h_state",
+    "0xc00c55e4": "h_mute"
+  }
+}

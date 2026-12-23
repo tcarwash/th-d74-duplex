@@ -1,0 +1,10 @@
+# never commit radio firmware or captures
+*.bin
+*.elf
+*.o
+*.dis
+*.jpg
+*.log
+lockpin-*.json
+stuck*.json
+__pycache__/

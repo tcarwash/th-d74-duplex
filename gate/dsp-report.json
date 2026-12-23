@@ -1,0 +1,10 @@
+{
+  "status": "OFFLINE, NOT FLASHED",
+  "base": "b8c1222aa24ba9b779447b9f0ac84352f287d256538323c713816a1e1b9d2dd2",
+  "sha256": "27f9acd7fe8bdc5c7439d58f39c3c1920763e97729b25f891df85685feea40e1",
+  "CA": "0xd562",
+  "base_CA": "0x8360",
+  "gate": "0x1183fd00",
+  "gate_bytes": 384,
+  "flag": "0xc01a2bf0"
+}
